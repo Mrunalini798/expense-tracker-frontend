@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>💰 Expense Tracker</h1>
+
+    <div class="card">
+      <input id="name" placeholder="Expense name" />
+      <input id="amount" type="number" placeholder="Amount" />
+      <input id="category" placeholder="Category" />
+      <input id="date" type="month" />
+      <button id="addBtn">Add / Update</button>
+    </div>
+
+    <input id="search" placeholder="🔍 Search expenses" />
+
+    <h3>Total: ₹<span id="total">0</span></h3>
+
+    <div id="categoryTotals"></div>
+
+    <ul id="list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
